@@ -5,7 +5,6 @@ category: 'technology'
 pubDate: 'Dec 5 2026'
 ---
 
-# Tokens, What are they good for?
 (written by human) 
 
 Early in my career, there was an exciting new idea presented to our team, it had to be implemented quickly and we had an aggressive deadline. 
